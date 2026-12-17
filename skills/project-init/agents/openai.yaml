@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目初始化"
+  short_description: "按轻量、标准或复杂模式创建项目模板，保留同名文件和已有规则"
+  default_prompt: "用 $project-init 在当前项目初始化标准模板，保留已有文件。"

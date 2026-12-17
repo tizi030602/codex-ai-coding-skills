@@ -1,0 +1,4 @@
+interface:
+  display_name: "持续开发"
+  short_description: "按当前里程碑逐项开发、自测、审查并更新进度，支持跨会话续做"
+  default_prompt: "用 $dev-loop 从实际代码和进度续做当前里程碑，完成后给我验证结果。"

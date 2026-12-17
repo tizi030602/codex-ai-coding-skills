@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互原型"
+  short_description: "根据核心用户路径制作能点击的界面原型，验证关键状态与交互"
+  default_prompt: "用 $prototype 做一个可以操作的核心流程原型，标明模拟部分。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求探索"
+  short_description: "追问影响决策的业务细节，给出首版范围、假设和成功标准"
+  default_prompt: "用 $project-discovery 帮我梳理产品想法，先讨论，不写代码。"

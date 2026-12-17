@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目复盘"
+  short_description: "从实际改动、缺陷和验收证据中提取复盘结论与可复用经验"
+  default_prompt: "用 $retrospective 复盘本次迭代，列出下次可以复用的经验。"

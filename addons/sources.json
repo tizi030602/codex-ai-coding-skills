@@ -1,0 +1,77 @@
+{
+  "shadcn": {
+    "repo": "shadcn-ui/ui",
+    "sha": "a934a52d241f9c6648a153680ea52bd13eb924a1",
+    "folder": "skills/shadcn",
+    "files": {
+      "agents/openai.yml": "35db91b1eef58b2abe01da9b88577de5a44e233b740cd93d692ddeeadd2afe4d",
+      "assets/shadcn-small.png": "0ecc62d682727f68fc4937eed19960c706714fa084d44f63028d611ae02bf3d7",
+      "assets/shadcn.png": "7d60ad6fec4d89a0d44ba5a3c9283d2fea0047af5467f9227040e20d927d39b7",
+      "assets/showcase/color-pair.tsx": "6028f0b677912216822fdaf76ae6b8863c429916ed4a9626b73f4de4506f8ee4",
+      "assets/showcase/preview-states.css": "8d9e3cec24dd01b11c5ba12196d0376a131797d9ad247ea624e66eb8bbf61b0e",
+      "assets/showcase/state-matrix.tsx": "07794119fe05ff735358b3f8ca30a8297617ab64dfb3901dce4d89fe5f443458",
+      "cli.md": "f774a3521897a62536a9865da7b48e8e5d9bbb0a2c7699c410bce727411cabec",
+      "customization.md": "a19e81c78843df255e85755e52659268d793845add845b34ad8091f62bff3af9",
+      "design-system-page.md": "c541d661af159548744be3e27f79e7da710ab83f9afd448a4346f7ff1531d328",
+      "design-system.md": "24dad0d9818bea251d7e20e48ae537c2ee42847feccf3f08c025167acec3a619",
+      "evals/evals.json": "28800b5805110c478b354796b664b6962ce1c5c4c53e4a850f7472850222f603",
+      "LICENSE.md": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "mcp.md": "8d696b4e45b7d0e337367248513bd9acebe8f3bcfd7b748c775e5a337c8f38c8",
+      "registry.md": "4f239be36bd2b58e17047db1ca80ab7da00e15a8b73242e5e4d50d113c4caa05",
+      "rules/base-vs-radix.md": "df2753285e78ae87a7495c9b0904f0af6a349c768daa87a86d77bb9312665129",
+      "rules/chat.md": "4b4610d487ddc9751f3cfe0c554a06560ac723fcc2460abad77a1d3c7c9a4b95",
+      "rules/composition.md": "6996d0c1953382579aa0427ceb6b1812e45401f601fe9203c0074e9360607507",
+      "rules/forms.md": "29593e14381e34626f8e0e9c15c59f3394b92a0623af6a6ec94585400123853c",
+      "rules/icons.md": "d4a58266648872d9ee07d0c2368843a1cb88b8253b7f528dd7bda9d68b6c2535",
+      "rules/styling.md": "f88fbd72dff862805b786dc7d7e4c74c83030fc278c5b97c993e4e665001798c",
+      "rules/ui-sdk.md": "acc2bf0736365ae8fed880d1113efbd99ee40c0992124054405f3e29b17f51df",
+      "scripts/showcase-coverage.mjs": "fb593e0806414d23b51354a46881f0b2873afc226bda0926a22f83cbd60af2fa",
+      "SKILL.md": "d14f1e8deb946bce9f139aaca6554b63eb245faa71f86b2072c189ba35ab3944"
+    }
+  },
+  "miniprogram-development": {
+    "repo": "TencentCloudBase/CloudBase-AI-Toolkit",
+    "sha": "83906b8b301c2d44db9f6ca12c8ad833e2d37d54",
+    "folder": "config/.claude/skills/miniprogram-development",
+    "files": {
+      "LICENSE.md": "d9dc995e7c280063ca3927b7c47c3d370e1ab6e5db706603175d73199a6b4a71",
+      "references/cloudbase-integration.md": "8188a33629ee6cbb85524f68bb6c22f867999cb251d8418e3bbc3b6e1cb0ab29",
+      "references/devtools-debug-preview.md": "68053091ae30aa453e2232f2406333aa7025beb506054fec976ddc771ab2c2a6",
+      "references/message-push-customer-service.md": "98b4e4979434bf3333a57fd75a866855d4591f01526ad1d231816299abbb61b4",
+      "references/pitfalls.md": "42573f82b431c963d927369bc0334e138020730a3cb5135f741f4f768d233723",
+      "references/seo-search-optimization.md": "669b84a249a73d3d0dca04f9e8234af2b05f05b6fa213f2fb16127cc90801ef6",
+      "references/wxide-vs-cloudbase-mcp.md": "54838714fe7eb3e98658a4052a2c210e96a011910bc21aeead44778951ac6c79",
+      "SKILL.md": "95e7f55e70488f700d04a061ed9665e4e6a0f0096c88b9815b6daf43e9b45a0f"
+    }
+  },
+  "llm-wiki": {
+    "repo": "noaul/llm-wiki",
+    "sha": "a970435ee35e16d1ea21d3dc34fe29361098ae96",
+    "folder": ".",
+    "files": {
+      "LICENSE": "ce1702d638e34829f490a6aee7c4bdf033cecf358e971df69ba758714d9f1d56",
+      "references/article-template.md": "a13ebdfafb97e4105462508a543d96231ea6e5f03555d71b01dd6915fa329d1c",
+      "references/index-template.md": "c4ce913343f5c4ee2c2d17e7d913c6ce37d4a95c4578d18d7e43bd107a076ebe",
+      "references/ingest-template.md": "0d0a8b6b4d50fd5fc182b274a5e4048521e8846131f47ece1a46b6bdeea1cf07",
+      "references/overview-template.md": "930f385907e81d39de8473ea95974fe866dfdfd44a2d8fa403db03834230f9c6",
+      "references/purpose-template.md": "9a06a5be736368c204fedb488678f67581629b1538ded64c2c779462be842e5a",
+      "references/query-template.md": "6a3949e5ca6f85e3da9c5b2e5b10e40c6a2e36b5bdd5b129d8c597aedf8f64b9",
+      "references/raw-template.md": "e5410f65d2017c2f9f8959fdc11f13cdbc99cf746ab8af34926bc6b8b4ff66bd",
+      "references/reflect-template.md": "d3186ceb422ecb989cc2e2e5bf77ae79ed0d99b1945ffdc78931b38f2f0c8b22",
+      "SKILL.md": "067ffc2f972ca9ebd045ee6107e5a8f7469b35e0e0929120b48a223f103e5254"
+    }
+  },
+  "grill-with-docs": {
+    "repo": "mattpocock/skills",
+    "sha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+    "folder": "skills/engineering/grill-with-docs",
+    "files": {
+      "LICENSE": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
+      "references/skills/engineering/domain-modeling/ADR-FORMAT.md": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4",
+      "references/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+      "references/skills/engineering/domain-modeling/SKILL.md": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+      "references/skills/productivity/grilling/SKILL.md": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+      "SKILL.md": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe"
+    }
+  }
+}

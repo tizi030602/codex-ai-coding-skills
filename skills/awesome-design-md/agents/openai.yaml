@@ -1,0 +1,4 @@
+interface:
+  display_name: "Awesome Design MD"
+  short_description: "从品牌设计资料中选择配色、字体和组件规则，为项目建立视觉规范"
+  default_prompt: "用 $awesome-design-md 为我的项目选一份设计参考，说明适合采用的配色和字体规则。"

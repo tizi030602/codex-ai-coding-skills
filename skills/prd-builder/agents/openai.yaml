@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品需求文档"
+  short_description: "把需求整理成可验收的用户场景、范围、业务规则和异常分支"
+  default_prompt: "用 $prd-builder 把当前需求整理为可验收的首版产品文档。"

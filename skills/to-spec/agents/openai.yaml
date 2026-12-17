@@ -1,0 +1,4 @@
+interface:
+  display_name: "规格与路线图"
+  short_description: "把产品需求转成实施规格、里程碑、开发任务和悬空项日志"
+  default_prompt: "用 $to-spec 将首版需求拆成规格、路线图、首批任务和悬空项。"

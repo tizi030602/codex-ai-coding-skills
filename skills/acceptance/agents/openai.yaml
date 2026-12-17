@@ -1,0 +1,4 @@
+interface:
+  display_name: "验收与发布准备"
+  short_description: "对照验收条件实测关键业务路径和异常情况，判断是否适合发布"
+  default_prompt: "用 $acceptance 检查当前版本的真实使用流程和发布条件，先不发布。"

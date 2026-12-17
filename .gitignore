@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.zip
+.env
+.env.*
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+/.codex/
+/.agents/
+/progress/
+/project-start-knowledge/
+/project-start-addons/

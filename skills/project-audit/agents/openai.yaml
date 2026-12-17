@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目完成度审查"
+  short_description: "追查占位实现、模拟数据、未接通的接口及跨模块遗漏，列出证据"
+  default_prompt: "用 $project-audit 检查首版还有哪些功能没有真正打通，先只报告。"
